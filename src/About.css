@@ -1,0 +1,23 @@
+/* About.css */
+.about {
+    max-width: 800px;
+    margin: 2rem auto;
+    padding: 2rem;
+    background: rgba(10, 25, 47, 0.8); 
+    border-radius: 8px;
+    color: #CCD6F6;
+    text-align: center;
+  }
+  
+  .about h2 {
+    font-size: 2rem;
+    color: #64FFDA;
+    margin-bottom: 1rem;
+  }
+  
+  .about p {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    margin-bottom: 1rem;
+  }
+  

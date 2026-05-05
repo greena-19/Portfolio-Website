@@ -1,0 +1,40 @@
+/* App.css */
+
+/* Reset/base styles (if you already have them, keep them) */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Make sure the html/body fill the viewport */
+html, body, #root {
+  height: 100%;
+}
+
+/* If you have a font family, keep it. Just showing an example here. */
+body {
+  font-family: 'Inter', sans-serif;
+  color: #CCD6F6;
+  line-height: 1.5;
+
+  /* 1) Set the circuit image as the background */
+  background: url("src\Background.jpg") no-repeat center center fixed;
+  background-size: cover;
+
+  /* 2) Optional subtle animation to shift the background for a "living" effect */
+  animation: shiftBg 30s linear infinite;
+}
+
+/* Keyframes for subtle background movement */
+@keyframes shiftBg {
+  0% {
+    background-position: center;
+  }
+  50% {
+    background-position: 48% 52%;
+  }
+  100% {
+    background-position: center;
+  }
+}

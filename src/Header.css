@@ -1,0 +1,56 @@
+.site-header {
+    background-color: #0A192F; /* Matches body color for a seamless top bar */
+  }
+  
+  .site-header nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1rem 2rem;
+  }
+  
+  /* Logo / Brand (top-left) */
+  .nav-logo {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #64FFDA; /* Accent color (teal) */
+    text-decoration: none;
+  }
+  
+  /* Navigation links (top-right) */
+  .nav-links {
+    display: flex;
+    gap: 1.5rem;
+  }
+  .nav-links {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+  
+  .nav-links a {
+    color: #8892B0; /* Slightly muted text */
+    text-decoration: none;
+    font-size: 0.95rem;
+    transition: color 0.2s ease;
+  }
+  
+  .nav-links a:hover {
+    color: #64FFDA;
+  }
+  
+  /* Resume button */
+  .resume-btn {
+    border: 1px solid #64FFDA;
+    color: #64FFDA;
+    padding: 0.5rem 1rem;
+    border-radius: 4px;
+    text-decoration: none;
+    transition: background-color 0.3s ease;
+  }
+  
+  .resume-btn:hover {
+    background-color: rgba(100, 255, 218, 0.1);
+  }
+  
+  

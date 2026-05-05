@@ -1,0 +1,151 @@
+/* Hero.css */
+.hero {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 4rem 2rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    min-height: calc(100vh - 70px);
+  }
+  
+  /* The highlight effect */
+  .highlighted {
+    box-shadow: 0 0 20px 5px rgba(100, 255, 218, 0.5);
+    transition: box-shadow 0.5s ease-in-out;
+  }
+  
+  /* Animate text from the left */
+  .hero h2,
+  .hero h1,
+  .hero h1 span,
+  .hero p {
+    opacity: 0;
+    transform: translateX(-40px);
+    animation: slideInLeft 0.8s ease forwards;
+  }
+  
+  /* Staggered delays */
+  .hero h1 {
+    animation-delay: 0.2s;
+  }
+  
+  .hero h1 span {
+    animation-delay: 0.4s;
+  }
+  
+  .hero p {
+    animation-delay: 0.6s;
+  }
+  
+  /* Keyframes for slide-in animation */
+  @keyframes slideInLeft {
+    0% {
+      opacity: 0;
+      transform: translateX(-40px);
+    }
+    100% {
+      opacity: 1;
+      transform: translateX(0);
+    }
+  }
+  
+  /* Text Styling */
+  .hero h2 {
+    color: #64FFDA;
+    font-size: 1rem;
+    font-weight: 400;
+    margin-bottom: 0.5rem;
+  }
+  
+  .hero h1 {
+    font-size: 3rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+    color: #CCD6F6;
+    line-height: 1.2;
+  }
+  
+  .hero h1 span {
+    display: block;
+    font-size: 3.2rem;
+    margin-top: 0.3rem;
+    color: #CCD6F6;
+  }
+  
+  .hero p {
+    color: #8892B0;
+    font-size: 1.1rem;
+    max-width: 600px;
+    margin: 1rem 0 2rem;
+  }
+  
+  /* Social Icons Container */
+  .social-container {
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+    margin: 2rem 0;
+  }
+  
+  /* Social Icon Styling */
+  .social-icon {
+    color: #64FFDA;
+    font-size: 3.5rem;
+    opacity: 0;
+    transform: scale(0.5);
+    animation: emergeFromInside 1s ease forwards;
+    animation-delay: 0.5s;
+    transition: transform 0.3s ease;
+  }
+  
+  .social-icon:hover {
+    transform: scale(1.1);
+  }
+  
+  /* Keyframes for emerging icons */
+  @keyframes emergeFromInside {
+    0% {
+      opacity: 0;
+      transform: scale(0.5);
+    }
+    100% {
+      opacity: 1;
+      transform: scale(1);
+    }
+  }
+  
+  /* Centered Resume Button */
+  .resume-btn {
+    display: block;
+    width: fit-content;
+    margin: 1rem auto 0;
+    background-color: transparent;
+    color: #64FFDA;
+    border: 1px solid #64FFDA;
+    padding: 0.75rem 1.25rem;
+    border-radius: 4px;
+    text-decoration: none;
+    font-weight: 500;
+    transition: background-color 0.3s ease;
+  }
+  
+  .resume-btn:hover {
+    background-color: rgba(100, 255, 218, 0.1);
+  }
+  
+  /* Responsive adjustments */
+  @media screen and (max-width: 768px) {
+    .hero h1 {
+      font-size: 2.2rem;
+    }
+  
+    .hero h1 span {
+      font-size: 2.4rem;
+    }
+  
+    .hero p {
+      font-size: 1rem;
+    }
+  }
+  
